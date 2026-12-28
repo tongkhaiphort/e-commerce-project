@@ -13,27 +13,24 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Tomorrow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
         rel="stylesheet">
-        <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 
 <body>
     <!-- navbar section -->
-
-
     <header class="navbar">
-
         <a href="#" class="logo">
             <img src="images/uniqlo.svg" alt="Uniqlo">
         </a>
 
         <nav class="nav-links">
             <div class="nav-item">
-                <a href="#">MEN</a>
+                <a class="" href="#">MEN</a>
 
                 <div class="dropdown-menu">
                     <div class="dropdown-column">
                         <h3>CLOTHING</h3>
-                        <div data-aos="fade-right" class="clo_image">
+                        <div class="clo_image">
                             <a href="">
                                 <img src="images/t-shirt.avif" alt="">
                             </a> <br>
@@ -63,6 +60,12 @@
                         <h3>BOTTOMS</h3>
                         <div class="clo_image">
                             <a href="">
+                                <img src="images/bottoms.avif" alt="">
+                            </a> <br>
+                            <a href="#">Bottoms</a>
+                        </div>
+                        <div class="clo_image">
+                            <a href="">
                                 <img src="images/jeans.avif" alt="">
                             </a> <br>
                             <a href="#">Jeans</a>
@@ -75,17 +78,34 @@
                         </div>
                         <div class="clo_image">
                             <a href="">
-                                <img src="images/acc.avif" alt="">
+                                <img src="images/loung.png" alt="">
                             </a> <br>
-                            <a href="#">Accessories</a>
+                            <a href="#">Lonugewear</a>
                         </div>
+                        
                     </div>
 
                     <div class="dropdown-column">
                         <h3>COLLECTION</h3>
-                        <a href="#">New Arrivals</a>
-                        <a href="#">Best Sellers</a>
-                        <a href="#">Sale</a>
+                        <div class="clo_image">
+                            <a href="">
+                                <img src="images/new.png" alt="">
+                            </a> <br>
+                            <a href="#">New Arrivals</a>
+                        </div>
+                        <div class="clo_image">
+                            <a href="">
+                                <img src="images/best.png" alt="">
+                            </a> <br>
+                            <a href="#">Best Sellers</a>
+                        </div>
+                        <div class="clo_image">
+                            <a href="">
+                                <img src="images/sale.png" alt="">
+                            </a> <br>
+                            <a href="#">Sale</a>
+                        </div>
+            
                     </div>
                 </div>
             </div>
@@ -130,18 +150,109 @@
 
     </section>
 
-    <!-- PRODUCT SECTION -->
-    <section class="products-section">
 
+    <!-- CATEGORY SECTION -->
+    <section class="category" aria-labelledby="category-heading">
+        <div class="cate_container">
+            <h2 id="category-heading" class="head_cate">Search by category</h2>
 
+            <div class="bd_cate">
+                <a href="#" class="cate_card">
+                    <div class="cate_img">
+                        <img src="images/outerwear.avif" alt="Outerwear">
+                    </div>
+                    <h3>Outerwear</h3>
+                </a>
+
+                <a href="#" class="cate_card">
+                    <div class="cate_img">
+                        <img src="images/t-shirt.avif" alt="T-Shirts">
+                    </div>
+                    <h3>T-Shirts</h3>
+                </a>
+
+                <a href="#" class="cate_card">
+                    <div class="cate_img">
+                        <img src="images/hoodies.avif" alt="Sweatshirts &amp; Hoodies">
+                    </div>
+                    <h3>Sweatshirts & Hoodies</h3>
+                </a>
+
+                <a href="#" class="cate_card">
+                    <div class="cate_img">
+                        <img src="images/shirt.avif" alt="Shirts">
+                    </div>
+                    <h3>Shirts</h3>
+                </a>
+
+                <a href="#" class="cate_card">
+                    <div class="cate_img">
+                        <img src="images/bottoms.avif" alt="Bottoms">
+                    </div>
+                    <h3>Bottoms</h3>
+                </a>
+
+                <a href="#" class="cate_card">
+                    <div class="cate_img">
+                        <img src="images/jeans.avif" alt="Jeans">
+                    </div>
+                    <h3>Jeans</h3>
+                </a>
+
+                <a href="#" class="cate_card">
+                    <div class="cate_img">
+                        <img src="images/innerwear.png" alt="Innerwear">
+                    </div>
+                    <h3>Innerwear</h3>
+                </a>
+
+                <a href="#" class="cate_card">
+                    <div class="cate_img">
+                        <img src="images/loung.png" alt="Loungewear">
+                    </div>
+                    <h3>Loungewear</h3>
+                </a>
+
+                <a href="#" class="cate_card">
+                    <div class="cate_img">
+                        <img src="images/acc.avif" alt="Accessories">
+                    </div>
+                    <h3>Accessories</h3>
+                </a>
+
+                <a href="#" class="cate_card">
+                    <div class="cate_img">
+                        <img src="images/new.png" alt="New Arrivals">
+                    </div>
+                    <h3>New Arrivals</h3>
+                </a>
+
+                <a href="#" class="cate_card">
+                    <div class="cate_img">
+                        <img src="images/best.png" alt="Best Sellers">
+                    </div>
+                    <h3>Best Sellers</h3>
+                </a>
+
+                <a href="#" class="cate_card">
+                    <div class="cate_img">
+                        <img src="images/sale.png" alt="Sale">
+                    </div>
+                    <h3>Sale</h3>
+                </a>
+            </div>
+        </div>
     </section>
 
 
-    <!-- category section -->
-    <div class="cate"></div>
+    <!-- PRODUCT SECTION -->
+    <section class="products-section">
+        <div class="card">
 
-    <!-- card section -->
-    <div class="card">
+        </div>
+
+    </section>
+
 
     </div>
 
