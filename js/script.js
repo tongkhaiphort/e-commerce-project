@@ -71,18 +71,49 @@ let categories = [
   },
 ];
 let categoryList = document.getElementById("categoryList");
+
 function ProductCate() {
   for (let i = 0; i < categories.length; i++) {
     categoryList.innerHTML += `
-            <a href="#" class="cate_card">
-                    <div class="cate_img">
-                        <img src="${categories[i].image}" alt="${categories[i].name}">
-                    </div>
-                    <h3>${categories[i].name}</h3>
-                </a>
-        `;
+      <a href="#productGrid" class="cate_card" id="cateCard${i}">
+        <div class="cate_img">
+          <img src="${categories[i].image}" alt="${categories[i].name}">
+        </div>
+        <h3>${categories[i].name}</h3>
+      </a>
+    `;
+  }
+
+  for (let i = 0; i < categories.length; i++) {
+    let cateCard = document.getElementById(`cateCard${i}`);
+    cateCard.addEventListener("click", ClickCate);
+
+    function ClickCate() {
+      if (categories[i].name === "Outerwear") {
+        for (let j = 0; j < productcard.length; j++) {
+          let card = document.getElementById(`productCard${j}`);
+          if (productcard[j].category1 === "Outerwear") {
+            card.style.display = "block";
+          } else {
+            card.style.display = "none";
+          }
+        }
+      }else if(categories[i].name === "T-Shirts"){
+        for(let j = 0; j < productcard.length; j++){
+          let card = document.getElementById(`productCard${j}`);
+          if(productcard[j].category1 === "T-Shirts"){
+            card.style.display = "block";
+          }else{
+            card.style.display = "none";
+          }
+        }
+      }
+    }
   }
 }
+
+
+
 ProductCate();
 //product card
 let productcard = [
@@ -92,6 +123,7 @@ let productcard = [
     image: "images/products/product1.avif",
     price: "$69.90",
     category: "MEN, XXS-3XL",
+    category1: "Outerwear",
     rating: "5",
     color: [
       {
@@ -141,6 +173,7 @@ let productcard = [
     image: "images/products/product2.avif",
     price: "$89.90",
     category: "MEN, XXS-3XL",
+    category1: "Outerwear",
     rating: "5",
     color: [
       {
@@ -162,8 +195,9 @@ let productcard = [
     id: 3,
     name: "BLOCKTECH Parka",
     image: "images/products/product3.avif",
-    category: "MEN, XXS-3XL",
     price: "$79.90",
+    category: "MEN, XXS-3XL",
+    category1: "Tshirt",
     rating: "5",
     color: [
       {
@@ -211,8 +245,9 @@ let productcard = [
     id: 4,
     name: "Comfort Jacket",
     image: "images/products/product4.avif",
-    category: "MEN, XXS-3XL",
     price: "$79.90",
+    category: "MEN, XXS-3XL",
+    category1: "Tshirt",
     rating: "5",
     color: [
       {
@@ -252,6 +287,234 @@ let productcard = [
         des: "Tailored-look comfort jacket cut from lightweight stretch jersey fabric so it moves effortlessly from workdays to casual evenings.",
         size: ["XXS", "XS", "S", "M", "L", "XL", "XXL", "3XL"],
         price: "$79.90",
+        rating: "5.0",
+      },
+    ],
+  },
+  {
+    id: 5,
+    name: "Keith Haring UT Graphic T-Shirt | New York",
+    image: "images/products/product5.avif",
+    price: "$24.90",
+    category: "MEN, XXS-3XL",
+    category1: "T-Shirts",
+    rating: "5",
+    color: [
+      {
+        name: "white",
+        image: ["images/products/product5.avif"],
+        des: "Soft 100% cotton crewneck UT graphic T-shirt featuring iconic New York apple pop art by Keith Haring in a relaxed everyday fit.",
+        size: ["XXS", "XS", "S", "M", "L", "XL", "XXL", "3XL"],
+        price: "$24.90",
+        rating: "5.0",
+      },
+    ],
+  },
+  {
+    id: 6,
+    name: "Jean-Michel Basquiat UT Graphic T-Shirt | Crown",
+    image: "images/products/product6.avif",
+    price: "$24.90",
+    category: "MEN, XXS-3XL",
+    category1: "T-Shirts",
+    rating: "5",
+    color: [
+      {
+        name: "black",
+        image: ["images/products/product6.avif"],
+        des: "Relaxed-fit black cotton UT graphic T-shirt highlighted with Jean-Michel Basquiat's signature crown artwork printed across the back.",
+        size: ["XXS", "XS", "S", "M", "L", "XL", "XXL", "3XL"],
+        price: "$24.90",
+        rating: "5.0",
+      },
+    ],
+  },
+  {
+    id: 7,
+    name: "Keith Haring UT Graphic T-Shirt | 1984",
+    image: "images/products/product7.avif",
+    price: "$24.90",
+    category: "MEN, XXS-3XL",
+    category1: "T-Shirts",
+    rating: "5",
+    color: [
+      {
+        name: "light-blue",
+        image: ["images/products/product7.avif"],
+        des: "Breathable cotton UT graphic T-shirt in light blue featuring vibrant orange archival Keith Haring exhibition artwork on the back.",
+        size: ["XXS", "XS", "S", "M", "L", "XL", "XXL", "3XL"],
+        price: "$24.90",
+        rating: "5.0",
+      },
+    ],
+  },
+  {
+    id: 8,
+    name: "Jean-Michel Basquiat UT Graphic Ringer T-Shirt",
+    image: "images/products/product8.avif",
+    price: "$24.90",
+    category: "MEN, XXS-3XL",
+    category1: "T-Shirts",
+    rating: "5",
+    color: [
+      {
+        name: "light-gray",
+        image: ["images/products/product8.avif"],
+        des: "Vintage-inspired heather gray ringer T-shirt finished with contrast black neck and sleeve trim and bold Jean-Michel Basquiat back art.",
+        size: ["XXS", "XS", "S", "M", "L", "XL", "XXL", "3XL"],
+        price: "$24.90",
+        rating: "5.0",
+      },
+    ],
+  },
+  {
+    id: 9,
+    name: "Oxford Striped Shirt | Yellow",
+    image: "images/products/product9.avif",
+    price: "$39.90",
+    category: "MEN, XXS-3XL",
+    category1: "Shirts",
+    rating: "5",
+    color: [
+      {
+        name: "yellow",
+        image: ["images/products/product9.avif"],
+        des: "Classic button-down collar Oxford shirt woven in soft cotton with crisp pale-yellow vertical stripes and a single chest pocket.",
+        size: ["XXS", "XS", "S", "M", "L", "XL", "XXL", "3XL"],
+        price: "$39.90",
+        rating: "5.0",
+      },
+    ],
+  },
+  {
+    id: 10,
+    name: "Oxford Striped Shirt | Blue",
+    image: "images/products/product10.avif",
+    price: "$39.90",
+    category: "MEN, XXS-3XL",
+    category1: "Shirts",
+    rating: "5",
+    color: [
+      {
+        name: "light-blue",
+        image: ["images/products/product10.avif"],
+        des: "Timeless light blue striped button-down Oxford shirt tailored for effortless styling worn tucked in or layered open over a tee.",
+        size: ["XXS", "XS", "S", "M", "L", "XL", "XXL", "3XL"],
+        price: "$39.90",
+        rating: "5.0",
+      },
+    ],
+  },
+  {
+    id: 11,
+    name: "Flannel Checked Shirt | Navy",
+    image: "images/products/product11.avif",
+    price: "$39.90",
+    category: "MEN, XXS-3XL",
+    category1: "Outerwear",
+    rating: "5",
+    color: [
+      {
+        name: "navy-check",
+        image: ["images/products/product11.avif"],
+        des: "Soft brushed 100% cotton flannel shirt in a classic navy and white plaid check pattern, designed for comfortable standalone or layered wear.",
+        size: ["XXS", "XS", "S", "M", "L", "XL", "XXL", "3XL"],
+        price: "$39.90",
+        rating: "5.0",
+      },
+    ],
+  },
+  {
+    id: 12,
+    name: "Flannel Checked Shirt | Beige",
+    image: "images/products/product12.avif",
+    price: "$39.90",
+    category: "MEN, XXS-3XL",
+    category1: "Outerwear",
+    rating: "5",
+    color: [
+      {
+        name: "beige-check",
+        image: ["images/products/product12.avif"],
+        des: "Warm brushed cotton flannel shirt featuring a subtle beige and olive check pattern with a relaxed silhouette and chest pocket.",
+        size: ["XXS", "XS", "S", "M", "L", "XL", "XXL", "3XL"],
+        price: "$39.90",
+        rating: "5.0",
+      },
+    ],
+  },
+  {
+    id: 13,
+    name: "EZY Wide Jeans",
+    image: "images/products/product13.avif",
+    price: "$49.90",
+    category: "MEN, XXS-3XL",
+    category1: "Jeans",
+    rating: "5",
+    color: [
+      {
+        name: "blue",
+        image: ["images/products/product13.avif"],
+        des: "Authentic indigo denim appearance paired with sweatpant-like stretch and softness inside for unrestricted everyday comfort.",
+        size: ["XXS", "XS", "S", "M", "L", "XL", "XXL", "3XL"],
+        price: "$49.90",
+        rating: "5.0",
+      },
+    ],
+  },
+  {
+    id: 14,
+    name: "Wide Straight Jeans",
+    image: "images/products/product14.avif",
+    price: "$49.90",
+    category: "MEN, 28-36 INCH",
+    category1: "Outerwear",
+    rating: "5",
+    color: [
+      {
+        name: "dark-gray",
+        image: ["images/products/product14.avif"],
+        des: "100% cotton wide straight jeans in washed dark charcoal with a relaxed leg from hip to hem for a clean modern silhouette.",
+        size: ["28", "29", "30", "31", "32", "33", "34", "36"],
+        price: "$49.90",
+        rating: "5.0",
+      },
+    ],
+  },
+  {
+    id: 15,
+    name: "Baggy Jeans",
+    image: "images/products/product15.avif",
+    price: "$49.90",
+    category: "MEN, 28-36 INCH",
+    category1: "Jeans",
+    rating: "5",
+    color: [
+      {
+        name: "light-blue",
+        image: ["images/products/product15.avif"],
+        des: "Mid-rise baggy denim jeans finished in a vintage light-blue wash for an effortless, draped streetwear-ready fit.",
+        size: ["28", "29", "30", "31", "32", "33", "34", "36"],
+        price: "$49.90",
+        rating: "5.0",
+      },
+    ],
+  },
+  {
+    id: 16,
+    name: "Selvedge Regular Fit Jeans",
+    image: "images/products/product16.avif",
+    price: "$49.90",
+    category: "MEN, 28-36 INCH",
+    category1: "Jeans",
+    rating: "5",
+    color: [
+      {
+        name: "dark-indigo",
+        image: ["images/products/product16.avif"],
+        des: "Crafted from authentic red-line selvedge denim with a hint of stretch in a timeless straight cut that develops unique character over time.",
+        size: ["28", "29", "30", "31", "32", "33", "34", "36"],
+        price: "$49.90",
         rating: "5.0",
       },
     ],
