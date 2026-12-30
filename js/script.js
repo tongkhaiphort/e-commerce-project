@@ -538,6 +538,7 @@ let productcard = [
       },
     ],
   },
+  
 ];
 //product card
 let productGrid = document.getElementById("productGrid");
@@ -567,7 +568,7 @@ function ProductCard() {
             ${productcard[i].rating}
           </div>
         </div>
-      </div>
+      </div id="leap">
     `;
   }
 
