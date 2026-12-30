@@ -100,6 +100,40 @@ function ProductCate() {
 }
 ProductCate();
 
+
+let navCategories = [
+  "T-Shirts",
+  "Shirts",
+  "Sweatshirts & Hoodies",
+  "Outerwear",
+  "Bottoms",
+  "Jeans",
+  "Innerwear",
+  "Loungewear",
+  "New Arrivals",
+  "Best Sellers",
+  "Sale",
+];
+
+function NavCate() {
+  for (let i = 0; i < navCategories.length; i++) {
+    let navCard = document.getElementById(`navCard${i}`);
+    navCard.addEventListener("click", ClickNav);
+
+    function ClickNav() {
+      for (let j = 0; j < productcard.length; j++) {
+        let card = document.getElementById(`productCard${j}`);
+        if (productcard[j].category1 === navCategories[i]) {
+          card.style.display = "block";
+        } else {
+          card.style.display = "none";
+        }
+      }
+    }
+  }
+}
+NavCate();
+
 //product card
 let productcard = [
   {
