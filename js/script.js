@@ -70,8 +70,6 @@ let categories = [
     image: "images/sale.png",
   },
 ];
-let categoryList = document.getElementById("categoryList");
-
 function ProductCate() {
   for (let i = 0; i < categories.length; i++) {
     categoryList.innerHTML += `
@@ -89,32 +87,19 @@ function ProductCate() {
     cateCard.addEventListener("click", ClickCate);
 
     function ClickCate() {
-      if (categories[i].name === "Outerwear") {
-        for (let j = 0; j < productcard.length; j++) {
-          let card = document.getElementById(`productCard${j}`);
-          if (productcard[j].category1 === "Outerwear") {
-            card.style.display = "block";
-          } else {
-            card.style.display = "none";
-          }
-        }
-      }else if(categories[i].name === "T-Shirts"){
-        for(let j = 0; j < productcard.length; j++){
-          let card = document.getElementById(`productCard${j}`);
-          if(productcard[j].category1 === "T-Shirts"){
-            card.style.display = "block";
-          }else{
-            card.style.display = "none";
-          }
+      for (let j = 0; j < productcard.length; j++) {
+        let card = document.getElementById(`productCard${j}`);
+        if (productcard[j].category1 === categories[i].name) {
+          card.style.display = "block";
+        } else {
+          card.style.display = "none";
         }
       }
     }
   }
 }
-
-
-
 ProductCate();
+
 //product card
 let productcard = [
   {
