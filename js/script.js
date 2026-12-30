@@ -1,13 +1,24 @@
 const navbar = document.querySelector(".navbar");
 
+// 1. Check if the navbar exists on the page
 if (navbar) {
-  const updateNavbar = () => {
-    navbar.classList.toggle("scrolled", window.scrollY > 40);
-  };
 
+  // 2. Create a regular function to check how far the user scrolled
+  function updateNavbar() {
+    if (window.scrollY > 40) {
+      navbar.classList.add("scrolled");
+    } else {
+      navbar.classList.remove("scrolled");
+    }
+  }
+
+  // 3. Run it once right away when the page loads
   updateNavbar();
-  window.addEventListener("scroll", updateNavbar, { passive: true });
+
+  // 4. Run it again every time the user scrolls
+  window.addEventListener("scroll", updateNavbar);
 }
+
 // category Product
 let categories = [
   {
@@ -61,7 +72,6 @@ let categories = [
 ];
 let categoryList = document.getElementById("categoryList");
 function ProductCate() {
-  if (!categoryList) return;
   for (let i = 0; i < categories.length; i++) {
     categoryList.innerHTML += `
             <a href="#" class="cate_card">
@@ -250,7 +260,7 @@ let productcard = [
 //product card
 let productGrid = document.getElementById("productGrid");
 function ProductCard() {
-  if (!productGrid) return;
+ 
   for (let i = 0; i < productcard.length; i++) {
     productGrid.innerHTML += `
       <div class="product-card" id="productCard${i}">
